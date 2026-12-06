@@ -43,7 +43,7 @@ The value is stored by Cursor and passed to the server as an environment
 variable. It never appears in this repository or in the command line.
 
 The server runs with [uv](https://docs.astral.sh/uv/), which must be on the
-PATH: `uvx --from "schemagate[mcp,databases]==1.19.2" schemagate-mcp`. The
+PATH: `uvx --from "schemagate[mcp,databases]==1.25.0" schemagate-mcp`. The
 first start downloads the package and the database drivers.
 
 Try it on `demo`: ask "which tables hold salary data?" as an anonymous caller,
